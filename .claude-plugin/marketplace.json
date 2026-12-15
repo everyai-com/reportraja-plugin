@@ -1,0 +1,14 @@
+{
+  "name": "reportraja",
+  "description": "ReportRaja: Weekly client reports, fast.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "reportraja",
+      "source": "./",
+      "description": "Weekly client reports, fast: create weekly report, render report text, report templates, week bounds."
+    }
+  ]
+}

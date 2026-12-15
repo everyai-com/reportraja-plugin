@@ -1,0 +1,28 @@
+{
+  "name": "reportraja",
+  "version": "1.0.0",
+  "description": "Weekly client reports, fast: create weekly report, render report text, report templates, week bounds.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://report-raja.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/reportraja-plugin",
+  "license": "MIT",
+  "keywords": [
+    "bounds",
+    "create",
+    "render",
+    "report",
+    "templates",
+    "text",
+    "week",
+    "weekly",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "ReportRaja",
+  "documentationUrl": "https://report-raja.magicteams.ai/",
+  "supportUrl": "https://report-raja.magicteams.ai/support",
+  "privacyPolicyUrl": "https://report-raja.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://report-raja.magicteams.ai/terms"
+}

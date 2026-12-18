@@ -4,14 +4,8 @@ Weekly client reports, fast. A Claude plugin by Magicteams AI that connects the 
 
 Tools: Create weekly report, Render report text, Report templates, Week bounds.
 
-- Website: https://report-raja.magicteams.ai/
-- Privacy: https://report-raja.magicteams.ai/privacy
-- Terms: https://report-raja.magicteams.ai/terms
-- Support: https://report-raja.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/reportraja-plugin
-/plugin install reportraja@reportraja
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

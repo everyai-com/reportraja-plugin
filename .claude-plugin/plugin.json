@@ -1,6 +1,6 @@
 {
   "name": "reportraja",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Weekly client reports, fast: create weekly report, render report text, report templates, week bounds.",
   "author": {
     "name": "Magicteams AI"
